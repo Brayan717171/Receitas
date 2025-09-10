@@ -1,0 +1,24 @@
+img{
+    height:450px;
+    }
+    body{
+    color: red;
+    font-size: 35px;
+    text-align: center;
+    background-color: #f555;
+    }
+    h1{
+      font-size:80px;
+      background-color: #f556;
+    }
+    h2{
+      font-size:50px;
+    }
+    li{
+      font-size:30px;
+    }
+        hr {
+            border: none;
+            height: 2px; 
+            background-color: #333;
+        }
